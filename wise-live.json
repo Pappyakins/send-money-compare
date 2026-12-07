@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:47:57.414243+00:00",
+  "updated": "2026-12-07T11:47:56.549655+00:00",
   "source": "Wise (wise.com gateway price feed)",
   "referenceAmountCad": 500,
   "note": "feeCad = flat fee, feePct = variable %, marginPct = 0 (Wise uses the mid-market rate)",
@@ -8,49 +8,49 @@
       "feeCad": 2.08,
       "feePct": 0.67,
       "marginPct": 0,
-      "midRate": 1009.84
+      "midRate": 1030.19
     },
     "GHS": {
       "feeCad": 3.47,
       "feePct": 1.19,
       "marginPct": 0,
-      "midRate": 8.31583
+      "midRate": 8.35767
     },
     "KES": {
       "feeCad": 4.11,
       "feePct": 1.09,
       "marginPct": 0,
-      "midRate": 91.1765
+      "midRate": 91.5649
     },
     "INR": {
       "feeCad": 2.03,
       "feePct": 0.58,
       "marginPct": 0,
-      "midRate": 64.7419
+      "midRate": 65.2409
     },
     "PHP": {
       "feeCad": 1.88,
       "feePct": 0.65,
       "marginPct": 0,
-      "midRate": 44.6466
+      "midRate": 45.1761
     },
     "USD": {
       "feeCad": 2.64,
       "feePct": 0.48,
       "marginPct": 0,
-      "midRate": 0.70028
+      "midRate": 0.703804
     },
     "GBP": {
       "feeCad": 1.91,
       "feePct": 0.49,
       "marginPct": 0,
-      "midRate": 0.535935
+      "midRate": 0.541117
     },
     "EUR": {
       "feeCad": 1.87,
       "feePct": 0.45,
       "marginPct": 0,
-      "midRate": 0.642017
+      "midRate": 0.647087
     }
   }
 }
